@@ -1,0 +1,8 @@
+Project: Student Management System
+
+Requirements:
+1. Add student names.
+2. Display student names.
+3. Use HTML for structure.
+4. Use CSS for styling.
+5. Use JavaScript for functionality.
